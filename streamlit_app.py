@@ -69,7 +69,7 @@ with st.sidebar:
     )
     st.markdown("**Dataset:** CIFAKE (Real CIFAR-10 vs. Stable Diffusion)")
     st.markdown("**Input pipeline:** 32×32 resize → 224×224 bicubic")
-    st.markdown("**Portfolio:** [vinayg.in/projects/truthscan](https://vinayg.in/projects/truthscan/)")
+    #st.markdown("**Portfolio:** [vinayg.in/projects/truthscan](https://vinayg.in/projects/truthscan/)")
     st.divider()
     st.caption(
         "Limitations: Trained on 32×32 CIFAKE imagery. Outputs serve as forensic "
